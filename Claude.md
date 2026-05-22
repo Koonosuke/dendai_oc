@@ -254,3 +254,8 @@ Raspberry Pi 5 と LLM8850 を用いて、インターネットに接続しな�
 - エッジLLMとクラウドLLMの動的切り替え
 - 多言語対応
 - 質問ログ分析
+
+<!-- SPECKIT START -->
+For additional context about technologies to be used, project structure,
+shell commands, and other important information, read the current plan
+<!-- SPECKIT END -->

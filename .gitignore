@@ -1,0 +1,18 @@
+# personal claude config
+.claude/settings.local.json
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# models & indexes (大きい・再生成可能)
+models/
+*.gguf
+*.bin
+chroma_db/
+
+# env / logs
+.env
+*.log
