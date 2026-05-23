@@ -16,3 +16,7 @@ chroma_db/
 # env / logs
 .env
 *.log
+
+# node
+node_modules/
+
